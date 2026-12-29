@@ -32,8 +32,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## DOUAE CHGADNA
-Machine Learning & Data Science Student.
+
 
 ## Note
 This project is for educational purposes and does not replace professional medical diagnosis.
