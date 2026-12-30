@@ -34,5 +34,3 @@ streamlit run app.py
 
 
 
-## Note
-This project is for educational purposes and does not replace professional medical diagnosis.
